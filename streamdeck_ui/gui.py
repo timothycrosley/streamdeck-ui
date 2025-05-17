@@ -520,7 +520,7 @@ def build_buttons(ui, tab) -> None:
     # Note that the button click event captures the ui variable, the current button
     #  and all the other buttons
     for button in buttons:
-        button.clicked.connect(lambda button=button, buttons=buttons: button_clicked(ui, button, buttons))
+        button.clicked.connect(lambda _checked, button=button, buttons=buttons: button_clicked(ui, button, buttons))
 
 
 def export_config(window) -> None:
