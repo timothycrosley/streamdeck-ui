@@ -1,0 +1,392 @@
+{
+    "streamdeck_ui_version": 1,
+    "state": {
+        "DL53K1A43785": {
+            "buttons": {
+                "0": {
+                    "0": {
+                        "icon": "/app/icons/logseq.png",
+                        "command": "/usr/bin/bash flatpak run com.logseq.Logseq",
+                        "brightness_change": 0,
+                        "text": "",
+                        "switch_page": 0,
+                        "write": ""
+                    },
+                    "1": {
+                        "icon": "/app/icons/obs.png",
+                        "text": "",
+                        "switch_page": 0,
+                        "command": "flatpak run com.obsproject.Studio"
+                    },
+                    "2": {
+                        "icon": "/app/icons/up.png",
+                        "command": "/home/morro/dotool/commands/up.sh",
+                        "text": "",
+                        "text_vertical_align": "middle-bottom",
+                        "keys": ""
+                    },
+                    "3": {
+                        "icon": "/app/icons/streamdeck-logo.png",
+                        "command": "/app/obs-websocket.py --scene PP_ANN",
+                        "text": "ANN",
+                        "write": "                                              "
+                    },
+                    "4": {
+                        "icon": "/app/icons/pp.png",
+                        "command": "/app/obs-websocket.py --scene 01_PP",
+                        "text": "PP",
+                        "keys": "",
+                        "write": "",
+                        "text_vertical_align": ""
+                    },
+                    "5": {
+                        "brightness_change": -10,
+                        "text": "LUMI -",
+                        "icon": "/app/icons/bulb-half.png"
+                    },
+                    "6": {
+                        "text": "LUMI+",
+                        "brightness_change": 10,
+                        "icon": "/app/icons/bulb-full.png"
+                    },
+                    "7": {
+                        "text": "",
+                        "keys": "",
+                        "icon": "/app/icons/down.png",
+                        "command": "/home/morro/dotool/commands/down.sh"
+                    },
+                    "8": {
+                        "command": "/app/obs-websocket.py --scene EXT",
+                        "icon": "/app/icons/desk.png",
+                        "text": "DESK",
+                        "text_vertical_align": "",
+                        "keys": "",
+                        "write": ""
+                    },
+                    "9": {
+                        "icon": "/app/icons/PC.png",
+                        "keys": "",
+                        "text": "DX",
+                        "command": "/app/obs-websocket.py --scene Desktop",
+                        "write": ""
+                    },
+                    "10": {
+                        "icon": "/app/icons/right-arrow.png",
+                        "command": "",
+                        "text": "NEXT",
+                        "text_vertical_align": "",
+                        "switch_page": 2
+                    },
+                    "11": {
+                        "brightness_change": 0,
+                        "text": "",
+                        "icon": "",
+                        "command": "",
+                        "text_vertical_align": "middle-bottom",
+                        "keys": "",
+                        "write": ""
+                    },
+                    "12": {
+                        "text": "",
+                        "brightness_change": 0,
+                        "icon": "/app/icons/alt-tab.png",
+                        "command": "",
+                        "keys": "alt+Tab",
+                        "write": ""
+                    },
+                    "13": {
+                        "icon": "/app/icons/REC.png",
+                        "command": "/app/obs-websocket.py --recstop",
+                        "keys": "",
+                        "text": "REC",
+                        "text_vertical_align": ""
+                    },
+                    "14": {
+                        "icon": "/app/icons/laptop.png",
+                        "keys": "",
+                        "command": "/app/obs-websocket.py --scene HDMI",
+                        "text": "HDMI",
+                        "text_vertical_align": "",
+                        "write": ""
+                    }
+                },
+                "1": {
+                    "0": {
+                        "icon": "",
+                        "switch_page": 0,
+                        "text": "BLACK",
+                        "command": "/home/morro/dotool/commands/black.sh"
+                    },
+                    "1": {
+                        "icon": "/app/icons/countdown.jpg",
+                        "text_vertical_align": "middle-bottom",
+                        "command": "/home/morro/dotool/commands/countdown.sh"
+                    },
+                    "2": {
+                        "icon": "/app/icons/pp.png",
+                        "text_vertical_align": "middle",
+                        "text": "",
+                        "command": "/home/morro/dotool/commands/pp.sh"
+                    },
+                    "3": {
+                        "icon": "/app/icons/pp-ospite.png",
+                        "command": "/home/morro/dotool/commands/splitscreen.sh"
+                    },
+                    "4": {
+                        "icon": "/app/icons/stop.png",
+                        "command": "/home/morro/dotool/commands/outro.sh"
+                    },
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {
+                        "icon": "/app/icons/left-arrow.png",
+                        "switch_page": 1,
+                        "text": "PREV",
+                        "text_vertical_align": ""
+                    },
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {
+                        "text": "NEXT",
+                        "switch_page": 3,
+                        "text_vertical_align": "",
+                        "icon": "/app/icons/right-arrow.png"
+                    }
+                },
+                "2": {
+                    "0": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/come_vuoi.wav",
+                        "text": "Come vuoi",
+                        "text_vertical_align": "middle"
+                    },
+                    "1": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/hai_ragione.wav",
+                        "text": "Hai ragione",
+                        "text_vertical_align": "middle"
+                    },
+                    "2": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/ok_amu.wav",
+                        "text": "Ok amu",
+                        "text_vertical_align": "middle"
+                    },
+                    "3": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/va_bene.wav",
+                        "text": "Va bene",
+                        "text_vertical_align": "middle"
+                    },
+                    "4": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/sei_bellissima.wav",
+                        "text": "Sei bellissima",
+                        "text_vertical_align": "middle"
+                    },
+                    "5": {
+                        "text": "ma stoca",
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/ma_stoca.wav",
+                        "text_vertical_align": "middle"
+                    },
+                    "6": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/maancheno.wav",
+                        "text": "ma anche no",
+                        "text_vertical_align": "middle"
+                    },
+                    "7": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/noncedubbio.wav",
+                        "text": "non c'\u00e8 dubbio",
+                        "text_vertical_align": "middle"
+                    },
+                    "8": {
+                        "text": "no aspetta",
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/no_aspetta.wav",
+                        "text_vertical_align": "middle"
+                    },
+                    "9": {
+                        "text": "sisi",
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/sisi.wav",
+                        "text_vertical_align": "middle"
+                    },
+                    "10": {
+                        "icon": "/app/icons/left-arrow.png",
+                        "text": "PREV",
+                        "switch_page": 2
+                    },
+                    "11": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/ciaziu.wav",
+                        "text": "ciaziu",
+                        "text_vertical_align": "middle"
+                    },
+                    "12": {
+                        "text": "portoilcazzo",
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/portoilcazzo.wav",
+                        "text_vertical_align": "middle"
+                    },
+                    "13": {
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/tachi.wav",
+                        "text": "tachi",
+                        "text_vertical_align": "middle"
+                    },
+                    "14": {
+                        "text": "staizittacimmia",
+                        "command": "mpv /home/morro/Documenti/risposte_pronte_per_la_zucchera/staizittacimmia.wav",
+                        "text_vertical_align": "middle"
+                    }
+                },
+                "3": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                },
+                "5": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                },
+                "6": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                },
+                "7": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                },
+                "9": {
+                    "0": {
+                        "icon": "/app/icons/left-arrow.png",
+                        "text": "PREV",
+                        "switch_page": 0
+                    },
+                    "1": {
+                        "icon": "/app/icons/right-arrow.png",
+                        "text": "NEXT",
+                        "switch_page": 1
+                    },
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                },
+                "4": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                },
+                "8": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                }
+            },
+            "page": 0,
+            "brightness": 18,
+            "brightness_dimmed": 0,
+            "display_timeout": 900
+        },
+        "null": {
+            "buttons": {
+                "0": {
+                    "0": {},
+                    "1": {},
+                    "2": {},
+                    "3": {},
+                    "4": {},
+                    "5": {},
+                    "6": {},
+                    "7": {},
+                    "8": {},
+                    "9": {},
+                    "10": {},
+                    "11": {},
+                    "12": {},
+                    "13": {},
+                    "14": {}
+                }
+            }
+        }
+    }
+}
